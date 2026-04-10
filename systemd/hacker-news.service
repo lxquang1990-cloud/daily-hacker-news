@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily Hacker News Automation
+After=network.target
+
+[Service]
+Type=oneshot
+User=snail
+WorkingDirectory=/home/snail/.openclaw/workspace/daily-hacker-news
+ExecStart=/usr/bin/python3 /home/snail/.openclaw/workspace/daily-hacker-news/main.py
+StandardOutput=journal
+StandardError=journal

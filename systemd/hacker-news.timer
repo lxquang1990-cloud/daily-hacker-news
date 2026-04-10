@@ -1,0 +1,10 @@
+[Unit]
+Description=Run Hacker News Automation twice daily
+
+[Timer]
+OnCalendar=08:00
+OnCalendar=13:00
+Persistent=true
+
+[Install]
+WantedBy=timers.target

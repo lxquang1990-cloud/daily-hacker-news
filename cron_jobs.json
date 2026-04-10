@@ -1,0 +1,14 @@
+[
+  {
+    "name": "HN-Morning",
+    "cron": "0 8 * * *",
+    "command": "python /home/snail/.openclaw/workspace/daily-hacker-news/main.py",
+    "enabled": true
+  },
+  {
+    "name": "HN-Afternoon", 
+    "cron": "0 13 * * *",
+    "command": "python /home/snail/.openclaw/workspace/daily-hacker-news/main.py",
+    "enabled": true
+  }
+]
